@@ -1,1 +1,1 @@
-Moved to 
+Moved to https://splitxplayz.gitbook.io/yuki/
